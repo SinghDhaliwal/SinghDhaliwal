@@ -18,7 +18,6 @@
 <br />
 <br />
 
-<img align="right" alt="Cybersecurity Terminal GIF" width="320px" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 Hi, I'm **Gurkirat Singh Dhaliwal**, a B.Tech. student in Artificial Intelligence & Machine Learning at Thapar Institute of Engineering & Technology, specializing in **Cybersecurity and Network Security**. 
 
